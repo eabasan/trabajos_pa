@@ -1,0 +1,48 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    max-width: 720px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+    color: #222;
+}
+
+h1 { font-size: 1.5rem; }
+
+fieldset { border: 1px solid #ccc; border-radius: 6px; margin-bottom: 1rem; }
+
+.campo { margin-bottom: 1rem; }
+.campo label.titulo { display: block; font-weight: bold; margin-bottom: .25rem; }
+.campo input[type="text"],
+.campo input[type="number"],
+.campo input[type="date"],
+.campo select,
+.campo textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: .4rem;
+    border: 1px solid #999;
+    border-radius: 4px;
+}
+.campo textarea { min-height: 7rem; }
+.opciones label { margin-right: 1.5rem; font-weight: normal; }
+
+.campo-invalido {
+    border: 2px solid #c0392b !important;
+    background: #fdecea;
+}
+.error { color: #c0392b; font-size: .9rem; margin: .25rem 0 0; }
+
+.resumen {
+    border: 1px solid #2e7d32;
+    background: #f1f8f1;
+    border-radius: 6px;
+    padding: 1rem 1.5rem;
+}
+.resumen p { margin: .4rem 0; }
+.nota { font-style: italic; color: #555; margin-left: 1rem; }
+
+button, .boton {
+    padding: .5rem 1.2rem;
+    font-size: 1rem;
+    cursor: pointer;
+}
