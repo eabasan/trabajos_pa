@@ -100,10 +100,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['reservas'])) {
     }
 }
 ?>
-<!DOCTYPE html>
 <html lang="es">
     <head>
-        <meta charset="UTF-8">
         <title>EPD 7 - Ejercicio 1</title>
         <link rel="stylesheet" href="estilos.css">
     </head>
@@ -256,10 +254,10 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['reservas'])) {
                             <?php endif; ?>
 
                             <?php if ($rowspanInst[$i] > 0): ?>
-                                <td rowspan="<?php echo $rowspanInst[$i]; ?>"><?php echo htmlspecialchars($fila['instructor']); ?></td>
+                                <td rowspan="<?php echo $rowspanInst[$i]; ?>"><?php echo $fila['instructor']; ?></td>
                             <?php endif; ?>
 
-                            <td><?php echo htmlspecialchars($fila['actividad']); ?></td>
+                            <td><?php echo $fila['actividad']; ?></td>
                             <td><?php echo intval($fila['duracion']); ?></td>
                             <td><?php echo intval($fila['participantes']); ?></td>
                             <td><?php echo htmlspecialchars($obsFmt); ?></td>
